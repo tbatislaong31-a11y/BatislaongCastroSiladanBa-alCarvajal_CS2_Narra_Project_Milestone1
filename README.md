@@ -1,4 +1,4 @@
-This Repository was made to store files for our project **Back2You**
+This Repository was made to store files for our project **Back2You**,
 Back2You™ is a project made by us students to make lost-and-found easier for schools, offices, and many more.
 Back2You™ is a program that allows its users to keep track of when an item was surrendered, and when it was claimed. 
 Other than that it shows where the object was found and its characteristics. 
